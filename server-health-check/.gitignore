@@ -1,0 +1,12 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Backup files
+*.bak
+
+# Temporary reports generated from scripts directory
+scripts/reports/

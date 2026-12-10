@@ -1,0 +1,62 @@
+
+{
+  "timestamp": "2026-12-10",
+  "cpu_percent": 0.5,
+  "memory": {
+    "percent": 60.2
+  },
+  "disk": {
+    "percent": 35.4
+  },
+  "status": {
+    "cpu": "OK",
+    "memory": "OK",
+    "disk": "OK"
+  },
+  "overall_status": "OK",
+  "docker": {
+    "containers": [
+      {
+        "name": "server-grafana",
+        "status": "Up 4 hours",
+        "running": true
+      },
+      {
+        "name": "server-node-exporter",
+        "status": "Up 4 hours",
+        "running": true
+      },
+      {
+        "name": "server-prometheus",
+        "status": "Up 4 hours",
+        "running": true
+      },
+      {
+        "name": "docker-day4_wordpress_1",
+        "status": "Up 4 hours",
+        "running": true
+      },
+      {
+        "name": "docker-day4_db_1",
+        "status": "Up 4 hours",
+        "running": true
+      }
+    ]
+  },
+  "logs": {
+    "total_requests": 5,
+    "status_codes": {
+      "200": 2,
+      "403": 1,
+      "404": 1,
+      "500": 1
+    },
+    "top_ips": [
+      ["192.168.1.10", 1],
+      ["192.168.1.11", 1],
+      ["192.168.1.12", 1]
+    ],
+    "4xx_errors": 2,
+    "5xx_errors": 1
+  }
+}
