@@ -71,7 +71,3 @@ For the Tool Calling demonstration:
 ```bash
 python main_sec.py
 ```
-
-## Security
-
-Never upload your real `.env` file or API key to GitHub.
